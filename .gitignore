@@ -1,0 +1,9 @@
+target/
+uploads/
+.vscode/
+.idea/
+.venv/
+venv/
+.env
+*.class
+*.log
